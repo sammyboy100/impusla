@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IMPULSA, por los callejeritos de Pachacútec</title>
+<meta name="claude:search" content="Página web de IMPULSA, iniciativa ciudadana que ayuda a perritos y gatitos de la calle en Pachacútec, Ventanilla. Muestra formas de ayudar, donación, formulario de voluntariado, guía para atender a un animal de la calle y cuentas. Estilo oscuro y cálido con fotos grandes.">
+<meta name="description" content="IMPULSA es una iniciativa ciudadana que ayuda a los perritos y gatitos de la calle en Pachacútec, Ventanilla.">
+<meta name="theme-color" content="#1c110b">
+<link rel="icon" href="marca/icono-color.png">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+
+<header class="cabecera" id="inicio">
+  <a class="marca" href="#inicio" aria-label="IMPULSA, inicio">
+    <img src="marca/icono-claro.png" alt="" width="1048" height="518"><span>IMPULSA</span>
+  </a>
+  <nav id="menu" aria-label="Principal">
+    <a href="#ayudar">Cómo ayudar</a>
+    <a href="#sumate">Voluntariado</a>
+    <a href="#guia">Encontré un callejerito</a>
+    <a href="#cuentas">Cuentas</a>
+  </nav>
+  <a class="boton" href="#donar">Donar</a>
+  <button class="abrir-menu" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i></button>
+</header>
+
+<main id="contenido">
+
+<section class="portada">
+  <div class="portada-foto"><img src="fotos/perro-portada.jpg" alt="Perrito marrón echado en la calle, mirando a la cámara" width="1274" height="847" fetchpriority="high"></div>
+  <div class="portada-texto">
+    <h1>Ellos también son vecinos</h1>
+    <p>Somos IMPULSA. Ayudamos a los perritos y gatitos de la calle en Pachacútec, Ventanilla.</p>
+    <div class="acciones">
+      <a class="boton" href="#ayudar">Quiero ayudar</a>
+      <a class="boton linea" href="#guia">Encontré un callejerito</a>
+    </div>
+  </div>
+</section>
+
+<section class="dato">
+  <p class="dato-cifra"><span id="cifra">6</span> millones</p>
+  <p class="dato-texto" id="relato">de perros viven en las calles del Perú. Algunos duermen en tu cuadra. Un plato de comida, un poco de agua y una esterilización a tiempo les cambian la vida.</p>
+  <p class="fuente">Cifra aproximada a nivel nacional. Fuente: <a href="https://repositorio.upch.edu.pe/bitstreams/10e0f808-a23b-4cd6-9bbc-f485991fdcef/download">estudio sobre Ventanilla, Universidad Peruana Cayetano Heredia</a>, que cita a Perú 21 (2023).</p>
+</section>
+
+<section class="ayudar" id="ayudar">
+  <div class="titulo-centro">
+    <h2>Ayuda como puedas</h2>
+    <p>No todos pueden adoptar. Todos pueden hacer algo.</p>
+  </div>
+  <div class="pestanas" role="group" aria-label="Formas de ayudar"></div>
+  <div class="carrusel" tabindex="0" aria-label="Formas de ayudar">
+    <article style="--foto:url(fotos/gato-comiendo.jpg);--pos:60% 60%">
+      <h3>Dona alimento</h3>
+      <p>Croquetas de perro o de gato, arroz, pollo o verduras para la olla.</p>
+      <a href="#donar">Ver cómo donar</a>
+    </article>
+    <article style="--foto:url(fotos/perro-descansa.jpg);--pos:40% 50%">
+      <h3>Sé voluntario</h3>
+      <p>Acompáñanos a repartir comida y agua, cocina o presta tu movilidad.</p>
+      <a href="#sumate" data-modo="ser voluntario">Quiero ser voluntario</a>
+    </article>
+    <article style="--foto:url(fotos/cachorros.jpg);--pos:50% 30%">
+      <h3>Adopta</h3>
+      <p>Dale un hogar para siempre a un perrito o gatito que hoy duerme afuera.</p>
+      <a href="#sumate" data-modo="adoptar">Quiero adoptar</a>
+    </article>
+    <article style="--foto:url(fotos/gatito-ladrillo.jpg);--pos:50% 40%">
+      <h3>Sé hogar temporal</h3>
+      <p>Cuídalo unos días o semanas mientras encontramos a su familia.</p>
+      <a href="#sumate" data-modo="ser hogar temporal">Ofrecer mi casa</a>
+    </article>
+    <article style="--foto:url(fotos/tres-gatos.jpg);--pos:50% 60%">
+      <h3>Apoya una esterilización</h3>
+      <p>Evita que nazcan más camadas en la calle. Es la ayuda que más dura.</p>
+      <a href="#sumate" data-modo="apoyar una esterilización">Quiero apoyar</a>
+    </article>
+    <article style="--foto:url(fotos/perros-lima.jpg);--pos:40% 50%">
+      <h3>Avisa de un caso</h3>
+      <p>Cuéntanos dónde hay un animalito herido, perdido o abandonado.</p>
+      <a href="#sumate" data-modo="avisar de un caso">Avisar</a>
+    </article>
+  </div>
+  <div class="flechas">
+    <button data-dir="-1" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button data-dir="1" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</section>
+
+<section class="donar" id="donar">
+  <div class="donar-caja">
+    <h2>Con S/ <output id="monto">10</output> sirves <output id="platos">2 platos</output></h2>
+    <div class="montos" role="group" aria-label="Elige un monto"></div>
+    <div class="tazones" aria-hidden="true"></div>
+    <p class="nota">Monto referencial por plato: croquetas, olla y agua.</p>
+  </div>
+  <div class="pago">
+    <h3>Dona con Yape o Plin</h3>
+    <p class="numero" id="numero"></p>
+    <p id="titular"></p>
+    <img id="qr" alt="Código QR para donar" hidden>
+    <button class="boton" id="copiar">Copiar número</button>
+    <p class="nota">Dona solo al número que aparece en esta página. Nunca entregues efectivo en la calle a nombre de IMPULSA.</p>
+  </div>
+</section>
+
+<section class="plato">
+  <h2>Qué lleva un buen plato</h2>
+  <div class="plato-cols">
+    <div>
+      <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l5 5L19 7"/></svg>Sí</h3>
+      <ul class="si"><li>Croquetas</li><li>Arroz cocido sin sal</li><li>Pollo sin hueso</li><li>Zanahoria y zapallo</li><li>Agua limpia, siempre</li></ul>
+    </div>
+    <div>
+      <h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Nunca</h3>
+      <ul class="no"><li>Cebolla</li><li>Ajo</li><li>Huesos cocidos</li><li>Chocolate</li><li>Comida salada o condimentada</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="mural" aria-label="Fotos de perritos y gatitos de la calle">
+  <div class="mural-escena" aria-hidden="true"></div>
+  <h2>Por ellos empezamos</h2>
+</section>
+
+<section class="sumate" id="sumate">
+  <h2>Súmate a IMPULSA</h2>
+  <form id="formulario" novalidate>
+    <p class="frase">
+      Hola, soy <label><span>Tu nombre</span><input id="nombre" name="nombre" type="text" autocomplete="given-name" placeholder="tu nombre" required></label>,
+      vivo en <label><span>Tu zona</span><input id="zona" name="zona" type="text" placeholder="tu zona o sector" required></label>
+      y quiero <label><span>Cómo quieres ayudar</span><select id="modo" name="modo">
+        <option>ser voluntario</option><option>adoptar</option><option>ser hogar temporal</option><option>apoyar una esterilización</option><option>donar alimento</option><option>avisar de un caso</option>
+      </select></label>.
+    </p>
+    <button class="boton oscuro" type="submit">Enviar por WhatsApp</button>
+    <p class="aviso" role="status" id="aviso"></p>
+  </form>
+</section>
+
+<div class="acordeones">
+<section id="guia">
+  <h2>Encontré un callejerito, ¿qué hago?</h2>
+  <ol class="pasos">
+    <li><h3>Acércate despacio</h3><p>Agáchate de costado, habla bajito y deja que él se acerque. Si gruñe, se encoge o retrocede, no lo toques.</p></li>
+    <li><h3>Ofrécele agua y comida</h3><p>Déjalas cerca y dale espacio. Primero agua, luego una porción pequeña.</p></li>
+    <li><h3>Averigua si tiene familia</h3><p>Busca un collar o placa y pregunta a los vecinos. Puede estar perdido, no abandonado.</p></li>
+    <li><h3>Toma una foto y anota el lugar</h3><p>Una foto clara y una referencia exacta, como un paradero, una manzana o una tienda, ayudan a encontrarlo después.</p></li>
+    <li><h3>Avísanos</h3><p>Cuéntanos qué viste y si está herido. <a href="#sumate" data-modo="avisar de un caso">Avisar de un caso</a></p></li>
+  </ol>
+  <p class="alerta"><strong>Si te muerde o te araña:</strong> lava la herida con agua y jabón durante 15 minutos y ve de inmediato al centro de salud más cercano, aunque parezca leve.</p>
+</section>
+
+<section id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <div class="preguntas">
+    <details name="faq"><summary>¿Quiénes son?</summary><p>Somos IMPULSA, una iniciativa ciudadana que ayuda a perritos y gatitos de la calle.</p></details>
+    <details name="faq"><summary>¿Dónde ayudan?</summary><p>En Pachacútec, distrito de Ventanilla, Callao.</p></details>
+    <details name="faq"><summary>¿Puedo donar cosas en lugar de dinero?</summary><p>Sí. Sirven croquetas, mantas, platos, correas y baldes para agua. Escríbenos y coordinamos la entrega.</p></details>
+    <details name="faq"><summary>¿Por qué es tan importante esterilizar?</summary><p>Porque una sola pareja puede tener varias camadas al año y muchas crías terminan en la calle. Esterilizar evita ese abandono antes de que ocurra.</p></details>
+    <details name="faq"><summary>¿Cómo sé que mi donación es segura?</summary><p>Usa solo el número publicado en esta página y revisa que el nombre del titular coincida antes de pagar. Si alguien te pide dinero por otro medio, avísanos.</p></details>
+  </div>
+</section>
+
+<section id="cuentas">
+  <h2>Cada sol, a la vista</h2>
+  <div id="libro"></div>
+</section>
+</div>
+
+<section class="cierre">
+  <canvas id="huella" aria-hidden="true"></canvas>
+  <h2><img src="marca/lema-claro.png" alt="El cambio empieza contigo." width="1164" height="180"></h2>
+  <a class="boton" href="#sumate">Súmate hoy</a>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="pie-marca">
+    <img src="marca/icono-claro.png" alt="" width="1048" height="518">
+    <p>IMPULSA<br><span>Iniciativa ciudadana</span></p>
+  </div>
+  <div><h2>Ayuda</h2><a href="#donar">Donar</a><a href="#sumate" data-modo="ser voluntario">Ser voluntario</a><a href="#sumate" data-modo="adoptar">Adoptar</a><a href="#sumate" data-modo="avisar de un caso">Avisar de un caso</a></div>
+  <div><h2>Conoce más</h2><a href="#guia">Encontré un callejerito</a><a href="#preguntas">Preguntas frecuentes</a><a href="#cuentas">Cuentas</a></div>
+  <div id="redes"><h2>Dónde estamos</h2><p>Pachacútec, Ventanilla<br>Callao, Perú</p></div>
+  <details class="creditos"><summary>Créditos de las fotos</summary>
+    <p>Fotos referenciales de Wikimedia Commons, recortadas. No muestran animales atendidos por IMPULSA.</p>
+    <ul id="creditos"></ul>
+  </details>
+</footer>
+
+<div class="toast" role="status" id="toast"></div>
+<script src="datos.js"></script>
+<script src="sitio.js"></script>
+</body>
+</html>
